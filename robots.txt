@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kuhikarkeshav.github.io/kk-templates/sitemap.xml
