@@ -1,18 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://kuhikarkeshav.github.io/kk-templates/</loc>
-    <lastmod>2026-12-26</lastmod>
-    <priority>1.0</priority>
-  </url>
-  <url>
-    <loc>https://kuhikarkeshav.github.io/kk-templates/p/freelance-gst-tracker/</loc>
-    <lastmod>2026-12-26</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://kuhikarkeshav.github.io/kk-templates/p/job-switch-kit/</loc>
-    <lastmod>2026-12-27</lastmod>
-    <priority>0.8</priority>
-  </url>
+  <url><loc>https://kuhikarkeshav.github.io/kk-templates/</loc></url>
+  <url><loc>https://kuhikarkeshav.github.io/kk-templates/p/freelance-gst-tracker/</loc></url>
+  <url><loc>https://kuhikarkeshav.github.io/kk-templates/p/home-loan-prepayment-kit/</loc></url>
+  <url><loc>https://kuhikarkeshav.github.io/kk-templates/p/job-switch-kit/</loc></url>
 </urlset>
